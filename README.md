@@ -448,13 +448,3 @@ window.open(
 );
 
 });
-Para publicar gratis
-Crear un repositorio en GitHub llamado:
-baby-shower-dinosaurios
-Subir todos los archivos.
-Ir a:
-Settings → Pages
-Seleccionar:
-Deploy from Branch
-Elegir:
-main / root
